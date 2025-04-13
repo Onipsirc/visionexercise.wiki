@@ -1,6 +1,6 @@
 ## Explanation of Code
 ### 1. upload.js
-- Javascript file that runs when a user uploads an image to the website. 
+- JavaScript file that runs when a user uploads an image to the website. 
 - Contains an event listener that detects when the form is submitted, and then retrieves the post data from app.js. 
 - Will then generate the client-side view for the user, which displays the image and formatted list of labels processed by Google Cloud Vision
 ### 2. app.js
@@ -10,7 +10,7 @@
 ### 3. index.ejs
 - HTML doc that contains the websites structure.
 - HTML form used to retrieve user input and button response
-- div tags used alongside Javascript to display image and list of labels to user client-side
+- div tags used alongside JavaScript to display image and list of labels to user client-side
 - script tags initialized at end of document
 
 
