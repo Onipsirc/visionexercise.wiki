@@ -1,4 +1,4 @@
-Demonstration
+# Demonstration
 1. Initial Webpage
 * ![image](https://github.com/user-attachments/assets/3e3f311b-7607-4449-b89b-b5d0264df3b5)
 2. After user uploads an image
