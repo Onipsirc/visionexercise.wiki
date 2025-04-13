@@ -7,7 +7,11 @@
 - Contains the initialization and setup code for the main project. 
 - Initializes multer, which allows users to upload images, and google cloud vision, which allows us to process the image. 
 - app.js contains the method detectLabels which handles on the server side image uploading and sending to google vision's client libraries, and returns the resulting labeled annotations.
-
+### 3. index.ejs
+- HTML doc that contains the websites structure.
+- HTML form used to retrieve user input and button response
+- div tags used alongside Javascript to display image and list of labels to user client-side
+- script tags initialized at end of document
 
 
 ## Google Cloud Setup and Deployment
