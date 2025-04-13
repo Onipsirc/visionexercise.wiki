@@ -1,10 +1,10 @@
 ## Explanation of Code
-1. upload.js
-Javascript file that runs when a user uploads an image to the website
+### 1. upload.js
+- Javascript file that runs when a user uploads an image to the website
 Contains an event listener that detects when the form is submitted, and then retrieves the post data from app.js.
 Will then generate the client-side view for the user, which displays the image and formatted list of labels processed by Google Cloud Vision
-2. app.js
-Contains the initialization and setup code for the main project. Initializes multer, which allows users to upload images, and google cloud vision, which allows us to process the image. app.js contains the method detectLabels which handles on the server side image uploading and sending to google vision's client libraries, and returns the resulting labeled annotations.
+### 2. app.js
+- Contains the initialization and setup code for the main project. Initializes multer, which allows users to upload images, and google cloud vision, which allows us to process the image. app.js contains the method detectLabels which handles on the server side image uploading and sending to google vision's client libraries, and returns the resulting labeled annotations.
 
 
 
